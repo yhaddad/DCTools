@@ -1,16 +1,16 @@
 boosthist:
-  # - ./data/merged-histogram-fes-2016APV.pkl.gz
-  #- ./data/merged-histogram-setif-2016APV.pkl.gz
-  #- ./data/merged-histogram-oran-2016APV.pkl.gz
-  #- ./data/merged-histogram-timbuktu-2016APV.pkl.gz
-  #- ./data/merged-histogram-tromso-2016APV-withDD.pkl.gz
-  - ./data/merged-histogram-tromso-2016APV-withDD.pkl.gz
+  # - ./data/merged-histogram-fes-2017.pkl.gz
+  #- ./data/merged-histogram-setif-2017.pkl.gz
+  #- ./data/merged-histogram-oran-2017.pkl.gz
+  #- ./data/merged-histogram-timbuktu-2017.pkl.gz
+  #- ./data/merged-histogram-tromso-2017-withDD.pkl.gz
+  - ./data/merged-histogram-cape-2017-withDD.pkl.gz
 xsections:
-  !include ./config/xsections_2018.yaml
+  !include ./config/vbs-ZZ/xsections_2017_allDY.yaml
 
 luminosity: 
-  value: 19.5
-  uncer: 1.025
+  value: 41.48
+  uncer: 1.023
 
 
 groups:
@@ -31,13 +31,26 @@ groups:
       "#46B3A5"
   DY:
     processes:
-      - DYJetsToTauTau_M-50_AtLeastOneEorMuDecay_massWgtFix_TuneCP5_13TeV-powhegMiNNLO-pythia8-photos     
+      - DYJetsToTauTau_M-50_AtLeastOneEorMuDecay_massWgtFix_TuneCP5_13TeV-powhegMiNNLO-pythia8-photos
+      - DYJetsToLL_0J_TuneCP5_13TeV-amcatnloFXFX-pythia8
+      - DYJetsToLL_1J_TuneCP5_13TeV-amcatnloFXFX-pythia8
+      - DYJetsToLL_2J_TuneCP5_13TeV-amcatnloFXFX-pythia8
       - DYJetsToLL_LHEFilterPtZ-0To50_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
       - DYJetsToLL_LHEFilterPtZ-50To100_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
       - DYJetsToLL_LHEFilterPtZ-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
       - DYJetsToLL_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
       - DYJetsToLL_LHEFilterPtZ-400To650_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
-      - DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8     
+      - DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8
+      #- DYJetsToLL_M-50_HT-100to200_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-1200to2500_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-200to400_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-2500toInf_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-400to600_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-600to800_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-70to100_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      #- DYJetsToLL_M-50_HT-800to1200_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
+      - DYJetsToLL_M-50_TuneCP5_13TeV-amcatnloFXFX-pythia8
+      #- DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8
       - EWKZ2Jets_ZToLL_M-50_TuneCP5_withDipoleRecoil_13TeV-madgraph-pythia8
     type:
       background
@@ -125,7 +138,6 @@ groups:
     color:
       "#181926"
 
-      
 plotting:
     cat-DY:
         dilep_mt:

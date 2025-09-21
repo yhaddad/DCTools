@@ -1,17 +1,15 @@
 boosthist:
-  # - ./data/merged-histogram-fes-2018.pkl.gz
-  #- ./data/merged-histogram-setif-2018.pkl.gz
-  #- ./data/merged-histogram-oran-2018.pkl.gz
-  #- ./data/merged-histogram-timbuktu-2018.pkl.gz
-  #- ./data/merged-histogram-tromso-2018-withDD.pkl.gz
-  - ./data/merged-histogram-cape-2018-withDD.pkl.gz
-    
+  # - ./data/merged-histogram-fes-2016.pkl.gz
+  # - ./data/merged-histogram-setif-2016.pkl.gz
+  #- ./data/merged-histogram-oran-2016.pkl.gz
+  #- ./data/merged-histogram-timbuktu-2016.pkl.gz
+  #- ./data/merged-histogram-tromso-2016-withDD.pkl.gz
+  - ./data/merged-histogram-cape-2016-withDD.pkl.gz
 xsections:
-  !include ./config/xsections_2018_allDY.yaml
+  !include ./config/vbs-ZZ/xsections_2016_allDY.yaml
 
-luminosity:
-  # from : https://docs.google.com/presentation/d/1gEF2jExqS1hWs-dlYgxrTT2xQztYbBZcrLdw45Aiy7g/edit#slide=id.gaa4333d304_0_0
-  value: 59.83
+luminosity: 
+  value: 16.5
   uncer: 1.025
 
 groups:
@@ -50,7 +48,7 @@ groups:
       #- DYJetsToLL_M-50_HT-600to800_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
       #- DYJetsToLL_M-50_HT-70to100_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
       #- DYJetsToLL_M-50_HT-800to1200_TuneCP5_PSweights_13TeV-madgraphMLM-pythia8
-      - DYJetsToLL_M-50_TuneCP5_13TeV-amcatnloFXFX-pythia8
+      #- DYJetsToLL_M-50_TuneCP5_13TeV-amcatnloFXFX-pythia8
       #- DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8
       - EWKZ2Jets_ZToLL_M-50_TuneCP5_withDipoleRecoil_13TeV-madgraph-pythia8
     type:
@@ -104,7 +102,7 @@ groups:
     type:
       background
     color:
-     "#580CCC"
+      "#580CCC"
   ZZ2l2nu:
     processes:
       - ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8
@@ -132,12 +130,12 @@ groups:
       - MuonEG
       - DoubleMuon
       - SingleMuon
-      - EGamma
+      - DoubleEG
+      - SingleMuon
     type:
       data
     color:
       "#181926"
-
 
 plotting:
     cat-DY:
