@@ -1,17 +1,18 @@
 boosthist:
-  # - ./data/merged-histogram-fes-2017.pkl.gz
-  #- ./data/merged-histogram-setif-2017.pkl.gz
-  #- ./data/merged-histogram-oran-2017.pkl.gz
-  #- ./data/merged-histogram-timbuktu-2017.pkl.gz
-  #- ./data/merged-histogram-tromso-2017-withDD.pkl.gz
-  - ./data/merged-histogram-cape-2017-withDD.pkl.gz
+  # - ./data/merged-histogram-fes-2018.pkl.gz
+  #- ./data/merged-histogram-setif-2018.pkl.gz
+  #- ./data/merged-histogram-oran-2018.pkl.gz
+  #- ./data/merged-histogram-timbuktu-2018.pkl.gz
+  #- ./data/merged-histogram-tromso-2018-withDD.pkl.gz
+  - ./data/merged-histogram-cape-2018-withDD.pkl.gz
+    
 xsections:
-  !include ./config/xsections_2017_allDY.yaml
+  !include ./config/vbs-ZZ/xsections_2018_allDY.yaml
 
-luminosity: 
-  value: 41.48
-  uncer: 1.023
-
+luminosity:
+  # from : https://docs.google.com/presentation/d/1gEF2jExqS1hWs-dlYgxrTT2xQztYbBZcrLdw45Aiy7g/edit#slide=id.gaa4333d304_0_0
+  value: 59.83
+  uncer: 1.025
 
 groups:
   WW:
@@ -103,7 +104,7 @@ groups:
     type:
       background
     color:
-      "#580CCC"
+     "#580CCC"
   ZZ2l2nu:
     processes:
       - ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8
@@ -131,12 +132,12 @@ groups:
       - MuonEG
       - DoubleMuon
       - SingleMuon
-      - DoubleEG
-      - SingleMuon
+      - EGamma
     type:
       data
     color:
       "#181926"
+
 
 plotting:
     cat-DY:
